@@ -2,6 +2,8 @@
 Apache Flink streaming is a distributed stream processing system supporting high fault-tolerance.
 
 In our pipeline we use two technologies (Kafka & Flink) to build a pipeline. We use Kafka as a source (Data producer) and a database (DB) as a sink (Save Data)
+
+![P2](https://user-images.githubusercontent.com/50442839/89716344-6b898b80-d9ac-11ea-91f7-97d665534c0d.png)
 Kafka
  The following steps, in Kafka Source, are
 Install and launch Kafka locally
